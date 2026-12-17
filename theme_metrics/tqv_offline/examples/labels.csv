@@ -1,0 +1,25 @@
+sentence_id,sentence,expected_pillars
+1,The council announced the date of its next housing statistics release six weeks in advance.,trustworthiness
+2,Analysts found that duplicate applications had inflated the waiting list total.,quality
+3,Local advice centres asked for a breakdown by household size so they could plan their services.,value
+4,A delivery van blocked the entrance to the town hall car park.,
+5,The team compared results from two estimation methods to see how sensitive the figures were to its assumptions.,quality
+6,The head of statistics declined a councillor’s request to delay publication until after the election.,trustworthiness
+7,The headline summary explained in everyday language how long applicants typically waited for an offer.,value
+8,The team explained in plain language why missing records made the figures for some neighbourhoods less reliable.,quality|value
+9,The office kitchen had run out of tea by mid-morning.,
+10,Only authorised staff could open the file containing applicants’ names and addresses.,trustworthiness
+11,The council announced the correction in advance and explained how a coding error had affected the published totals.,trustworthiness|quality
+12,The table headings were updated so people using screen readers could tell which figures belonged to each area.,value
+13,"After hearing from housing charities, the team added figures on how long families spent in temporary accommodation.",value
+14,Dr. Patel compared a sample of records with the original applications to check for transcription errors.,quality
+15,The online booking calendar showed which meeting rooms were free on Friday.,
+16,The council named the official responsible for approving releases and set out how staff could raise concerns.,trustworthiness
+17,The published estimates showed a margin of error of 2.5 percentage points for the smallest group.,quality
+18,The printed leaflet was found under a stack of envelopes.,
+19,The statistics team published a timetable for future releases and offered the tables in a format that people could use with assistive technology.,trustworthiness|value
+20,Readers could find and download the ward-level figures from the same page as the summary.,value
+21,The team asked local charities which figures they needed and used their feedback to test whether the existing data covered those groups.,quality|value
+22,Publication decisions followed the same rules regardless of whether the findings reflected well on the council.,trustworthiness
+23,The methods note explained why a change in eligibility made this year’s waiting list figures difficult to compare with last year’s.,quality
+24,The quality of the coffee improved after the café changed suppliers.,

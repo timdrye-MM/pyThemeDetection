@@ -1,0 +1,13 @@
+sentence_id,sentence,expected_profiles
+1,"Requests are currently scattered across shared inboxes, so customers often have to chase for a reply.",Benefits
+2,A single intake process would reduce the number of requests that go unanswered.,Benefits
+3,The service uses a rules engine to assign each request to the right team.,Features
+4,Its connector synchronises records with the existing customer database.,Features
+5,"The annual subscription is £24,000, with a one-off £6,000 implementation charge in the first year.",Budgetary
+6,Finance estimates the proposal will pay for itself within eleven months by reducing overtime costs.,Budgetary
+7,Automatic reminders would help staff respond before customers need to follow up.,Benefits|Features
+8,The customer portal lets people check their case status without calling the support desk.,Benefits|Features
+9,"The current delays cost the business an estimated £40,000 a year in penalties and are a frequent source of complaints.",Benefits|Budgetary
+10,The next planning meeting is on Tuesday.,
+11,The office kitchen is being painted this week.,
+12,The proposal will be circulated after the meeting.,

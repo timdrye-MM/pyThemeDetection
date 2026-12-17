@@ -1,0 +1,25 @@
+sentence_id,sentence,trustworthiness,quality,value,matched_pillars,no_match
+1,The council announced the date of its next housing statistics release six weeks in advance.,0.3298233151435852,0.17704364657402039,0.22660231590270996,trustworthiness,false
+2,Analysts found that duplicate applications had inflated the waiting list total.,0.041002579033374786,0.10114677250385284,0.1101834625005722,,true
+3,Local advice centres asked for a breakdown by household size so they could plan their services.,0.22622539103031158,0.3552802503108978,0.267278254032135,quality,false
+4,A delivery van blocked the entrance to the town hall car park.,0.014149092137813568,-0.022636933252215385,-0.02202007919549942,,true
+5,The team compared results from two estimation methods to see how sensitive the figures were to its assumptions.,0.38002294301986694,0.47156140208244324,0.44403302669525146,trustworthiness|quality|value,false
+6,The head of statistics declined a councillor’s request to delay publication until after the election.,0.31895920634269714,0.2513076066970825,0.2482137233018875,trustworthiness,false
+7,The headline summary explained in everyday language how long applicants typically waited for an offer.,0.24166668951511383,0.17255491018295288,0.2904026508331299,,true
+8,The team explained in plain language why missing records made the figures for some neighbourhoods less reliable.,0.3296537399291992,0.3969404697418213,0.4627167284488678,trustworthiness|quality|value,false
+9,The office kitchen had run out of tea by mid-morning.,0.04747045785188675,0.0901932492852211,0.047050878405570984,,true
+10,Only authorised staff could open the file containing applicants’ names and addresses.,0.17589354515075684,0.12567205727100372,0.12293743342161179,,true
+11,The council announced the correction in advance and explained how a coding error had affected the published totals.,0.27184340357780457,0.23862123489379883,0.23989012837409973,,true
+12,The table headings were updated so people using screen readers could tell which figures belonged to each area.,0.2739216387271881,0.1912507861852646,0.38678354024887085,value,false
+13,"After hearing from housing charities, the team added figures on how long families spent in temporary accommodation.",0.22831496596336365,0.22630438208580017,0.1694803386926651,,true
+14,Dr. Patel compared a sample of records with the original applications to check for transcription errors.,0.2908022701740265,0.37673377990722656,0.30102717876434326,quality,false
+15,The online booking calendar showed which meeting rooms were free on Friday.,0.14852741360664368,-0.001432536169886589,0.09695596247911453,,true
+16,The council named the official responsible for approving releases and set out how staff could raise concerns.,0.4064905643463135,0.2506529688835144,0.259097158908844,trustworthiness,false
+17,The published estimates showed a margin of error of 2.5 percentage points for the smallest group.,0.2900061011314392,0.30679765343666077,0.29239150881767273,,true
+18,The printed leaflet was found under a stack of envelopes.,0.07799086719751358,-0.004452405497431755,0.09268612414598465,,true
+19,The statistics team published a timetable for future releases and offered the tables in a format that people could use with assistive technology.,0.6032530069351196,0.34816744923591614,0.5331211090087891,trustworthiness|quality|value,false
+20,Readers could find and download the ward-level figures from the same page as the summary.,0.3089425563812256,0.21093544363975525,0.36458197236061096,value,false
+21,The team asked local charities which figures they needed and used their feedback to test whether the existing data covered those groups.,0.29394102096557617,0.44006213545799255,0.32894188165664673,quality|value,false
+22,Publication decisions followed the same rules regardless of whether the findings reflected well on the council.,0.22261756658554077,0.16120502352714539,0.2256164848804474,,true
+23,The methods note explained why a change in eligibility made this year’s waiting list figures difficult to compare with last year’s.,0.27735477685928345,0.3985533118247986,0.23562310636043549,quality,false
+24,The quality of the coffee improved after the café changed suppliers.,0.10368554294109344,0.20048856735229492,0.15596164762973785,,true
