@@ -1,0 +1,13 @@
+sentence_id,sentence,score_Benefits,score_Features,score_Budgetary,matched_profiles,no_match
+1,"Requests are currently scattered across shared inboxes, so customers often have to chase for a reply.",0.2910284399986267,0.15147699415683746,0.10690874606370926,Benefits,false
+2,A single intake process would reduce the number of requests that go unanswered.,0.3526815176010132,0.09724058210849762,0.12506896257400513,Benefits,false
+3,The service uses a rules engine to assign each request to the right team.,0.27083200216293335,0.4324261248111725,0.12707993388175964,Benefits|Features,false
+4,Its connector synchronises records with the existing customer database.,0.15165796875953674,0.25249728560447693,0.038995273411273956,Features,false
+5,"The annual subscription is £24,000, with a one-off £6,000 implementation charge in the first year.",0.13165204226970673,0.06878377497196198,0.22754830121994019,Budgetary,false
+6,Finance estimates the proposal will pay for itself within eleven months by reducing overtime costs.,0.19257040321826935,0.03327804058790207,0.3670545220375061,Budgetary,false
+7,Automatic reminders would help staff respond before customers need to follow up.,0.3445374667644501,0.21559099853038788,0.15506941080093384,Benefits|Features,false
+8,The customer portal lets people check their case status without calling the support desk.,0.25318604707717896,0.3447810113430023,0.05406717583537102,Benefits|Features,false
+9,"The current delays cost the business an estimated £40,000 a year in penalties and are a frequent source of complaints.",0.3288005590438843,0.09866325557231903,0.3405994474887848,Benefits|Budgetary,false
+10,The next planning meeting is on Tuesday.,0.11115781962871552,0.10270200669765472,0.21883362531661987,Budgetary,false
+11,The office kitchen is being painted this week.,0.006982841528952122,0.046620894223451614,0.04903789982199669,,true
+12,The proposal will be circulated after the meeting.,0.18535122275352478,0.17212654650211334,0.2539973258972168,Budgetary,false
