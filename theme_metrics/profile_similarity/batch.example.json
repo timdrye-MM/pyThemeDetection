@@ -1,0 +1,22 @@
+{
+  "model": "models/all-MiniLM-L6-v2",
+  "profiles": {
+    "Benefits": "examples/business/benefits.md",
+    "Features": "examples/business/features.md",
+    "Budgetary": "examples/business/budgetary.md"
+  },
+  "threshold": 0.20,
+  "language": "en",
+  "documents": [
+    {
+      "input": "examples/business/service_proposal.txt",
+      "output": "results/service_proposal_scores.csv"
+    },
+    {
+      "input": "examples/business/rollout_note.txt",
+      "output": "results/rollout_note_summary.csv",
+      "mode": "summarize",
+      "threshold": 0.25
+    }
+  ]
+}
