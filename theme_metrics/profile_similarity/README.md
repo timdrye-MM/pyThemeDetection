@@ -24,7 +24,14 @@ hf download sentence-transformers/all-MiniLM-L6-v2 \
   1_Pooling/config.json model.safetensors \
   --revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41 \
   --local-dir models/all-MiniLM-L6-v2
+  
+  
+  
 ```
+## windows prompt single line 
+
+hf download sentence-transformers/all-MiniLM-L6-v2 config.json config_sentence_transformers.json modules.json sentence_bert_config.json special_tokens_map.json tokenizer.json tokenizer_config.json vocab.txt 1_Pooling/config.json model.safetensors  --revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41 --local-dir models/all-MiniLM-L6-v2
+
 
 For a separate offline machine, prepare wheels on a connected machine with the same operating system, architecture and Python version. Run `python -m pip download --only-binary=:all: -r requirements.txt -d wheelhouse`. Copy the bundle, model directories and wheelhouse to the offline machine. In its virtual environment, install with `python -m pip install --no-index --find-links=wheelhouse -r requirements.txt`. To use a CPU-specific PyTorch wheel, follow the platform instructions when preparing the environment or wheelhouse. [PyTorch installation instructions](https://pytorch.org/get-started/locally/)
 
@@ -39,6 +46,10 @@ python tqv_similarity.py score examples/business/service_proposal.txt \
   --profile Budgetary examples/business/budgetary.md \
   --model models/all-MiniLM-L6-v2 --threshold 0.20 > scores.csv
 ```
+
+''' windows prompt
+
+python tqv_similarity.py score examples/business/service_proposal.txt  --profile Benefits examples/business/benefits.md  --profile Features examples/business/features.md  --profile Budgetary examples/business/budgetary.md  --model models/all-MiniLM-L6-v2 --threshold 0.20 > scores.csv
 
 The output has one row per sentence and a cosine similarity score for each profile. Each profile score is the highest similarity to any passage in its document. Every score at or above the cutoff counts as a match. `no_match` is true when all three scores fall below the cutoff. To compare emphasis across the full document, use the same command with `summarize` in place of `score`. The summary gives match counts, shares of all sentences, and mean similarities. A sentence can match more than one profile, so match shares can add up to more than 100%.
 

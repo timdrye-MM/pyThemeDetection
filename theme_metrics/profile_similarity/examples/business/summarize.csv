@@ -1,0 +1,5 @@
+kind,profile,sentences,share_of_document,mean_similarity
+profile,Benefits,6,0.500000,0.218370
+profile,Features,4,0.333333,0.168016
+profile,Budgetary,5,0.416667,0.172022
+no_match,,1,0.083333,
